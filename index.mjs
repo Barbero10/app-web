@@ -1,0 +1,13 @@
+import express from 'express'
+import {Pool} from 'pg'
+
+
+
+const PUERTO = process.env.PORT || 3000
+ const app=express()
+
+ app.get ('/test',(req,res)=>{
+    res.send ('test okey')
+ })
+
+ app.listen()
